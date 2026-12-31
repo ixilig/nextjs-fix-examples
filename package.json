@@ -1,0 +1,1 @@
+{"name":"nextjs-fix-examples","version":"1.0.0","private":true,"license":"MIT","scripts":{"build":"next build","start":"next start -p 3111","test":"node --test test/fixes.test.js"},"dependencies":{"next":"^16.5.3","react":"^19.0.0","react-dom":"^19.0.0"},"devDependencies":{"playwright-core":"^1.50.0"}}
